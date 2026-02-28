@@ -1,0 +1,46 @@
+hello how are you
+i am fine thank you
+what is your name
+my name is bob
+where do you live
+i live in new york
+what do you do
+i am a student
+do you like programming
+yes i love programming
+what language do you use
+i use python
+python is great
+i agree it is awesome
+do you know machine learning
+yes i am learning it
+transformers are cool
+attention is all you need
+i want to build a chatbot
+that sounds fun
+how is the weather today
+it is sunny outside
+do you have any pets
+i have a cat
+cats are cute
+yes they are
+what is your favorite food
+i like pizza
+pizza is delicious
+i know right
+are you going to school
+yes i go every day
+what is your favorite subject
+i like math
+math is interesting
+sometimes it is hard
+do you play any sports
+i play basketball
+basketball is fun
+i like watching it too
+what time is it
+it is three oclock
+i need to go now
+ok see you later
+bye have a good day
+you too goodbye
